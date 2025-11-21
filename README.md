@@ -1,0 +1,2 @@
+# Transcriptomic-Response-to-Dexamethasone-Complete-RNA-seq-Workflow-Reproduction-Airway-Dataset-
+A reproducible end-to-end RNA-seq pipeline in R using the airway dataset to model glucocorticoid-driven transcriptional responses. Includes full QC, variance stabilization, PCA, sample clustering, normalization, DESeq2 differential expression, gene ranking, visualization, and structured documentation.
